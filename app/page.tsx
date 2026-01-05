@@ -3,8 +3,7 @@ import Hero from "@/components/hero";
 import About from "@/components/about";
 import Services from "@/components/services";
 import ProjectGrid from "@/components/projectGrid";
-import Publications from "@/components/publications";
-
+import Publications from "./publications/page";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-900">

@@ -12,11 +12,14 @@ export default function Navbar() {
     document.body.style.overflow = isOpen ? "hidden" : "unset";
   }, [isOpen]);
 
-  const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "Skills", href: "#skill" },
-    { name: "Projects", href: "#projects" },
-    { name: "Archive", href: "#publications" },
+
+   const navLinks = [
+  { name: "Home", href: "/" },
+  { name: "Skills", href: "/skills" },
+  { name: "Projects", href: "/#projects" },
+   { name: "Archive", href: "/publications" },
+
+
   ];
 
   return (
